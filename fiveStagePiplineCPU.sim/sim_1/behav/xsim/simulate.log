@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+Starting Hazard Detection (Brakes) Verification...
+FATAL ERROR (Test 5): You braked for x0! The CPU is wasting a clock cycle.
+$stop called at time : 50 ns : File "C:/Work/piplineCPUProject/fiveStagePiplineCPUVivado/fiveStagePiplineCPU/fiveStagePiplineCPU.srcs/sim_1/new/hazard_detection_tb.v" Line 109
